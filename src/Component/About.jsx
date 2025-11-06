@@ -130,6 +130,7 @@ const About = () => {
                 <div>
                   <h4 className="text-amber-50 font-semibold">{title}</h4>
                   <p className="text-amber-200 text-sm">{desc}</p>
+                    
                 </div>
               </div>
             ))}

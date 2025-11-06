@@ -6,7 +6,7 @@ const Banner = () => {
   return (
     <div className="relative min-h-screen w-full flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
-      <div 
+      <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: 'url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80")',
@@ -43,10 +43,10 @@ const Banner = () => {
 
       {/* Main Content Container */}
       <div className="relative w-full px-4 sm:px-6 lg:px-12 py-20 lg:py-32 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-        
+
         {/* Left Content */}
         <div className="space-y-8 text-white lg:ml-36 lg:-mt-24">
-          
+
           {/* Badge with Animation */}
           <div className="inline-flex items-center bg-gradient-to-r from-amber-500 to-amber-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg backdrop-blur-sm animate-pulse hover:animate-none hover:scale-105 transition-transform duration-300">
             <Star className="h-5 w-5 fill-current mr-2 animate-spin-slow" />
@@ -68,6 +68,7 @@ const Banner = () => {
 
           {/* Stats */}
           <div className="flex flex-wrap gap-8">
+            {/* card 1 */}
             <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:scale-105 transition-transform duration-300 animate-float-stat">
               <div className="bg-amber-600 p-3 rounded-xl shadow-lg animate-wiggle">
                 <Coffee className="h-6 w-6 text-white" />
@@ -77,9 +78,9 @@ const Banner = () => {
                 <p className="text-amber-200 text-sm font-medium">Premium Blends</p>
               </div>
             </div>
-
-            <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:scale-105 transition-transform duration-300 animate-float-stat" style={{animationDelay: '0.2s'}}>
-              <div className="bg-amber-600 p-3 rounded-xl shadow-lg animate-wiggle" style={{animationDelay: '0.3s'}}>
+            {/* card 2 */}
+            <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:scale-105 transition-transform duration-300 animate-float-stat" style={{ animationDelay: '0.2s' }}>
+              <div className="bg-amber-600 p-3 rounded-xl shadow-lg animate-wiggle" style={{ animationDelay: '0.3s' }}>
                 <Star className="h-6 w-6 text-white" />
               </div>
               <div>
@@ -87,9 +88,9 @@ const Banner = () => {
                 <p className="text-amber-200 text-sm font-medium">Customer Rating</p>
               </div>
             </div>
-
-            <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:scale-105 transition-transform duration-300 animate-float-stat" style={{animationDelay: '0.4s'}}>
-              <div className="bg-amber-600 p-3 rounded-xl shadow-lg animate-wiggle" style={{animationDelay: '0.6s'}}>
+            {/* card 3 */}
+            <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:scale-105 transition-transform duration-300 animate-float-stat" style={{ animationDelay: '0.4s' }}>
+              <div className="bg-amber-600 p-3 rounded-xl shadow-lg animate-wiggle" style={{ animationDelay: '0.6s' }}>
                 <MapPin className="h-6 w-6 text-white" />
               </div>
               <div>
@@ -127,10 +128,10 @@ const Banner = () => {
 
           {/* Main Coffee Showcase */}
           <div className="relative">
-            
+
             {/* Featured Coffee Card */}
             <div className="relative bg-gradient-to-br from-amber-900/40 to-amber-800/20 backdrop-blur-md rounded-3xl p-8 border border-amber-600/30 shadow-2xl max-w-lg transform hover:scale-105 transition-all duration-500 animate-float-card">
-              
+
               {/* Popular Badge */}
               <div className="absolute -top-3 -right-3 bg-gradient-to-r from-red-500 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-bold flex items-center space-x-1 z-10 shadow-lg animate-bounce">
                 <TrendingUp className="h-4 w-4" />
@@ -140,7 +141,7 @@ const Banner = () => {
               {/* Coffee Image Container */}
               <div className="relative bg-gradient-to-br from-amber-800 to-amber-900 rounded-2xl p-6 shadow-inner">
                 <div className="bg-gradient-to-br from-amber-700 to-amber-800 rounded-xl p-8 relative overflow-hidden">
-                  
+
                   {/* Animated Coffee Cup */}
                   <div className="flex justify-center items-center">
                     <div className="relative w-64 h-64 animate-coffee-sway">
@@ -148,10 +149,10 @@ const Banner = () => {
                       <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-48 h-40 bg-gradient-to-b from-amber-900 to-amber-800 rounded-b-2xl rounded-t-lg shadow-2xl">
                         {/* Animated Coffee Surface */}
                         <div className="absolute top-0 left-0 w-full h-8 bg-gradient-to-r from-amber-700 via-amber-600 to-amber-700 rounded-t-lg animate-coffee-swirl"></div>
-                        
+
                         {/* Cup Rim */}
                         <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 w-52 h-4 bg-gradient-to-b from-amber-200 to-amber-300 rounded-full shadow-lg"></div>
-                        
+
                         {/* Cup Handle */}
                         <div className="absolute top-12 -right-6 w-6 h-20 border-4 border-amber-300 rounded-full"></div>
                       </div>
@@ -184,7 +185,7 @@ const Banner = () => {
                     ))}
                   </div>
                 </div>
-                
+
                 {/* Add to Favorites */}
                 <button className="mt-4 group bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 flex items-center space-x-2 mx-auto hover:scale-105 animate-heart-beat">
                   <Heart className="h-5 w-5 group-hover:fill-red-400 group-hover:text-red-400 transition-colors duration-300 group-hover:animate-heart-pulse" />
