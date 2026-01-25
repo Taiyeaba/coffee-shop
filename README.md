@@ -9,7 +9,7 @@ Fully responsive and mobile-friendly design
 
 Beautiful banner and hero section with animated icons
 
-Interactive product cards (quantity control, favorite option, and price info)
+Interactive product cards (quantity control, favorite option, and price info) 
 
 Customer reviews with star ratings and filters
 
@@ -51,3 +51,5 @@ Stylish cards with subtle animation for an engaging experience.
 
 The color palette follows warm coffee tones (amber, brown, cream) mixed with gradients for a premium café vibe.
 All components are built with Tailwind utility classes for easy customization.
+
+Live link : [https://charming-tartufo-669b96.netlify.app/](https://charming-tartufo-669b96.netlify.app/)
